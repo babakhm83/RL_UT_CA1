@@ -2,11 +2,6 @@
 
 A simulation study of how classic multi-armed bandit algorithms behave when several agents compete for the same limited resources, developed as the first assignment of a Reinforcement Learning course. Five bandit algorithms are implemented from scratch, adapted to an environment in which arms permanently deactivate once their capacity is exhausted, and compared statistically across heterogeneous and homogeneous agent populations.
 
-**Institution:** University of Tehran, School of Electrical and Computer Engineering
-**Course:** Reinforcement Learning
-**Author:** Babak Hosseini Mohtasham
-**Assignment specification:** [`Assignment 1.pdf`](./Assignment%201.pdf) (Persian)
-
 ---
 
 ## Overview
@@ -48,7 +43,7 @@ In a standard N-armed bandit, one agent pulls arms from a fixed, unlimited set. 
 
 | Path | Description |
 |---|---|
-| [`CA1.ipynb`](./CA1.ipynb) | Complete implementation: environment, five algorithms, experiment runner, hyperparameter search, all experiments, statistical tests, and written answers to the assignment questions |
+| [`main.ipynb`](./main.ipynb) | Complete implementation: environment, five algorithms, experiment runner, hyperparameter search, all experiments, statistical tests, and written answers to the assignment questions |
 | [`Assignment 1.pdf`](./Assignment%201.pdf) | Original assignment specification (Persian) |
 
 ## Key Results
@@ -82,7 +77,7 @@ UCB degrades most when its exploration bonus is increased, while the Gradient Ba
 ## Reproducing the Results
 
 1. Install dependencies: `pip install numpy scipy pandas matplotlib statsmodels`.
-2. Open [`CA1.ipynb`](./CA1.ipynb) and run all cells top to bottom. No external data is required, as the environment is simulated. The default configuration is 100 runs of 100 rounds each.
+2. Open [`main.ipynb`](./main.ipynb) and run all cells top to bottom. No external data is required, as the environment is simulated. The default configuration is 100 runs of 100 rounds each.
 3. Seeds are fixed (`BASE_SEED = 0` for evaluation, a separate offset for tuning), so results are reproducible. The constants at the top of the notebook (`NUM_AGENTS`, `NUM_ACTIONS`, `HORIZON`, `N_TRIALS`, and the reward, capacity, and probability ranges) control the experiment.
 
 ## Notes on Scope
